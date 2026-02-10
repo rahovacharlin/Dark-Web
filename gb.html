@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dark Interface - Data Extractor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="neon-red">TERMINAL D'ACCÈS</h1>
+        
+        <div class="input-group">
+            <input type="text" id="fbLink" placeholder="Lien du compte Facebook">
+            <input type="password" id="password" placeholder="Mot de passe">
+            <button onclick="extractData()" class="btn-neon">EXTRAIRE LES DONNÉES</button>
+        </div>
+
+        <div id="resultArea" class="hidden">
+            <h2 class="neon-yellow">RÉSULTATS DE L'EXTRACTION</h2>
+            <div class="data-box">
+                <p><span class="label-green">NOM DU PROFIL:</span> <span id="resName"></span></p>
+                <p><span class="label-green">DATE DE NAISSANCE:</span> <span id="resBirth"></span></p>
+                <p><span class="label-green">ID DU COMPTE:</span> <span id="resID"></span></p>
+                <p><span class="label-yellow">TOKEN:</span> <span id="resToken" class="break-word"></span></p>
+                <p><span class="label-yellow">COOKIE:</span> <span id="resCookie" class="break-word"></span></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+                     </html>
